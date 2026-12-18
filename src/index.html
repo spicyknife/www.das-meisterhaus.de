@@ -121,6 +121,16 @@
       fbq("track", "Contact");
     </script>
 
+    <!-- Hypofy-Rechner (Finanzierungsrechner): iframe-Hoehe automatisch anpassen -->
+    <script>
+      window.addEventListener('message', function (e) {
+        if (!e.data || e.data.type !== 'resize' || typeof e.data.height !== 'number') return;
+        Array.prototype.forEach.call(document.querySelectorAll('iframe[data-embed-widget]'), function (frame) {
+          if (e.source === frame.contentWindow) frame.style.height = e.data.height + 'px';
+        });
+      });
+    </script>
+
     <!-- Meta Pixel Code -->
 
 <script>

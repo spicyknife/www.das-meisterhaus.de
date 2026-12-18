@@ -13,6 +13,8 @@ import { BudgetrechnerComponent } from './service/budgetrechner/budgetrechner.co
 import { ZinsrechnerComponent } from './service/zinsrechner/zinsrechner.component';
 import { ZinsbindungComponent} from './service/zinsbindung/zinsbindung.component';
 import { TilgungsrechnerComponent } from './service/tilgungsrechner/tilgungsrechner.component';
+import { AngebotsvergleichComponent } from './service/angebotsvergleich/angebotsvergleich.component';
+import { KapitalanlagerechnerComponent } from './service/kapitalanlagerechner/kapitalanlagerechner.component';
 import { FinanzierungsanfrageComponent } from './service/finanzierungsanfrage/finanzierungsanfrage.component';
 import { KonfiguratorComponent } from './bauen/konfigurator/konfigurator.component';
 import { StepBauweise } from './bauen/konfigurator/step-bauweise/step-bauweise.component';
@@ -41,6 +43,8 @@ const routes: Routes = [
   { path: 'zinsrechner', component: ZinsrechnerComponent},
   { path: 'vergleich-zinsbindung', component: ZinsbindungComponent},
   { path: 'tilgungsrechner', component: TilgungsrechnerComponent},
+  { path: 'angebotsvergleich', component: AngebotsvergleichComponent},
+  { path: 'kapitalanlagerechner', component: KapitalanlagerechnerComponent},
   { path: 'finanzierungsanfrage', component: FinanzierungsanfrageComponent},
   { path: 'starte-konfigurator', component: KonfigStartComponent},
   { path: 'konfigurator', component: KonfiguratorComponent},
@@ -68,6 +72,8 @@ export const routingComponents = [
   ZinsrechnerComponent,
   ZinsbindungComponent,
   TilgungsrechnerComponent,
+  AngebotsvergleichComponent,
+  KapitalanlagerechnerComponent,
   FinanzierungsanfrageComponent,
   KonfiguratorComponent,
   StepBauweise,

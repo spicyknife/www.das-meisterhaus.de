@@ -31,6 +31,8 @@ import { BudgetrechnerComponent } from './service/budgetrechner/budgetrechner.co
 import { ZinsrechnerComponent } from './service/zinsrechner/zinsrechner.component';
 import { ZinsbindungComponent } from './service/zinsbindung/zinsbindung.component';
 import { TilgungsrechnerComponent } from './service/tilgungsrechner/tilgungsrechner.component';
+import { AngebotsvergleichComponent } from './service/angebotsvergleich/angebotsvergleich.component';
+import { KapitalanlagerechnerComponent } from './service/kapitalanlagerechner/kapitalanlagerechner.component';
 import { KonfigStartComponent } from './bauen/konfigurator/start/start.component';
 import { KonfiguratorComponent } from './bauen/konfigurator/konfigurator.component';
 import { KonfiguratorHeadComponent } from './bauen/konfigurator/konfigurator-head/konfigurator-head.component';
@@ -74,6 +76,8 @@ import { KaufenComponent } from './kaufen/kaufen.component';
     ZinsrechnerComponent,
     ZinsbindungComponent,
     TilgungsrechnerComponent,
+    AngebotsvergleichComponent,
+    KapitalanlagerechnerComponent,
     KonfigStartComponent,
     KonfiguratorComponent,
     KonfiguratorHeadComponent,

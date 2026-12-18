@@ -168,6 +168,13 @@ input.ng-invalid.ng-touched {
   border: 1px solid #f6f6f6;
   margin: 7em 0 3em 0;
 }
+.hypofy-tool {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  border: none;
+  margin: 7em 0 3em 0;
+}
 
 
 /*************************/
@@ -285,7 +292,8 @@ input.ng-invalid.ng-touched {
   /*************************/
   /* BAUFI-TOOLS */
   /*************************/
-  .baufi-tool {
+  .baufi-tool,
+  .hypofy-tool {
     margin: 3em 0;
   }
 }

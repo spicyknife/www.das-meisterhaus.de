@@ -95,10 +95,25 @@ export class KonfiguratorService {
 
   geheZumVorherigenSchritt() {
     if (this.aktuellerStep > 1){
+      // Auswahl des verlassenen Schritts zurücksetzen
+      const feld = this.stepFeld[this.aktuellerStep];
+      if (feld) {
+        this.formular.get(feld)?.reset();
+      }
       this.aktuellerStep--;
       this.abgeschlossen = false;
     }
   }
+
+  private readonly stepFeld: { [step: number]: string } = {
+    1: 'bauweise',
+    2: 'dachform',
+    3: 'aktionshaus',
+    4: 'dachfarbe',
+    5: 'fensterfarbe',
+    6: 'kamin',
+    7: 'ausstattung',
+  };
 
   setzeZurueck() {
     this.formular.reset();
@@ -388,21 +403,21 @@ export enum Ausstattung {
 
 export const Preise = {
   bauweise: {
-    [Bauweise.holz]: 319900,
-    [Bauweise.massiv]: 319900
+    [Bauweise.holz]: 412200,
+    [Bauweise.massiv]: 349900
   },
   dachform: {
     [Dachform.satteldach]: {
-      [Bauweise.holz]: 319900,
-      [Bauweise.massiv]: 319900
+      [Bauweise.holz]: 412200,
+      [Bauweise.massiv]: 349900
     },
     [Dachform.erker]: {
-      [Bauweise.holz]: 331690,
-      [Bauweise.massiv]: 328690
+      [Bauweise.holz]: 434900,
+      [Bauweise.massiv]: 359790
     },
     [Dachform.vollgeschoss]: {
-      [Bauweise.holz]: 334840,
-      [Bauweise.massiv]: 330890,
+      [Bauweise.holz]: 428200,
+      [Bauweise.massiv]: 369550,
     }
   },
   fensterfarbe: {
